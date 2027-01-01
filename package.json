@@ -1,0 +1,20 @@
+{
+  "name": "pongdang-island",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "2~6명이 실시간으로 겨루는 물풍선 웹 게임",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/sim.js"
+  },
+  "dependencies": {
+    "@fontsource/black-han-sans": "^6.0.1",
+    "@fontsource/jua": "^6.0.1",
+    "qrcode": "^1.5.4",
+    "ws": "^8.23.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
